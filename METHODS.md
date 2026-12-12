@@ -4,7 +4,7 @@ PPLT-AGIKS lidar analysis, December 2026. Coordinates EPSG:6348 (NAD83(2011) / U
 
 ## What the package holds
 
-- **3D model** (web page): 2022 lidar thinned for display (600,000 points on Dutch, 950,000 on Patience) plus every return inside a tree crown at full density (2,208,758 and 6,306,984). Colour by land cover, true colour (NAIP 2023), height, leaf type, condition or 2011–22 growth; click a tree to isolate it.
+- **3D model** (web page): 2022 lidar thinned for display (600,000 points on Dutch, 950,000 on Patience); zooming in loads every 2022 return not flagged as noise or withheld, in 64 m tiles (11,399,907 and 17,805,738). Colour by land cover, true colour (NAIP 2023), ground relief (a multi-directional hillshade of a 0.5 m ground model, relief doubled), height, leaf type, condition or 2011–22 growth; hide points above a chosen height to see the ground; click a tree to isolate it.
 - **Forest tables** (Sheet, downloads as .xlsx): summary, composition, condition, change 2011–2022, the 25 tallest trees per island, and an inventory of all 9,638 trees ≥ 5 m.
 - **GIS zips**, one per dataset: land cover; tree crowns; treetops; canopy change 2011–2022; canopy height 2014 and 2022; the classified 2022 point cloud of each island; 3D models of the 25 tallest trees per island. Each zip has a README with its files and fields.
 

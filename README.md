@@ -6,19 +6,21 @@ Produced by PPLT-AGIKS, Pocasset Pokanoket Land Trust, December 2026.
 
 ## Viewing the model
 
-The page loads its data with `fetch`, so open it through a web server rather than double-clicking `index.html`:
+The live viewer is at https://ryanpocasset.github.io/DutchPatience3D/. To run it locally, serve the folder rather than double-clicking `index.html`, since the page loads its data with `fetch`:
 
 ```
 python3 -m http.server 8000
 ```
 
-Then go to http://localhost:8000. Pick an island, colour the points by land cover, true colour, height, leaf type, condition or 2011–22 growth, and click any tree to see its measurements or isolate it at full lidar density. With GitHub Pages turned on for this repository, the same page serves from the repository root.
+Then go to http://localhost:8000.
+
+Pick an island and colour the points by land cover, true colour, ground relief, height, leaf type, condition or 2011–22 growth. Zooming in loads the full 2022 point cloud around the view in 64 m tiles: 11.4 million points on Dutch, 17.8 million on Patience. To see structures on the ground, colour by ground relief and set Show to ground only. The canopy drops away, and on Dutch the batteries, gun pits, foundations and roads of Fort Greble stand out. Edge shading darkens breaks in depth; turn it off when looking at canopy. Click any tree to see its measurements or isolate it at full density.
 
 ## Contents
 
 | Path | What it is |
 |---|---|
-| `index.html`, `data/` | The 3D viewer (three.js) and its point and tree data. Binary arrays are packed into lossless PNGs. |
+| `index.html`, `data/` | The 3D viewer (three.js) and its data: a thinned point cloud per island, the full 2022 point cloud (noise removed) in 64 m tiles under `data/*_tiles/`, tree records, and the NAIP 2023 and ground-relief images that colour the points. Binary arrays are packed into lossless PNGs. |
 | `tables/Dutch_Patience_forest_tables.xlsx` | Forest tables: summary, composition, condition, change 2011–2022, tallest 25 per island, tree inventory, methods. |
 | `tables/Tree_inventory_2022.csv` | One row per tree ≥ 5 m (9,638 trees): heights above ground and sea level, crown size, leaf type, condition, growth, coordinates. |
 | `METHODS.md` | Sources, processing steps, accuracy and limits. |
