@@ -23,7 +23,9 @@ Then go to http://localhost:8000. Pick an island, colour the points by land cove
 | `tables/Tree_inventory_2022.csv` | One row per tree ≥ 5 m (9,638 trees): heights above ground and sea level, crown size, leaf type, condition, growth, coordinates. |
 | `METHODS.md` | Sources, processing steps, accuracy and limits. |
 | `analysis/` | The working notebook and helper module that built everything. |
-| Releases | GIS packages, one zip per dataset: land cover, tree crowns, treetops, canopy change 2011–2022, canopy height 2014/2022, 3D models of the 25 tallest trees per island, and the classified 2022 point cloud of each island (LAZ with TreeID, LandCover and height above ground). |
+| `gis/` | GIS packages, one zip per dataset, each with a README: land cover, tree crowns, treetops, canopy change 2011–2022, canopy height 2014/2022, and 3D models (OBJ) of the 25 tallest trees per island. |
+
+The classified 2022 point clouds (LAZ with TreeID, LandCover and height above ground; 96 MB for Dutch, 168 MB for Patience) are kept out of the repository because of GitHub's file-size limit and are distributed separately.
 
 ## Headline numbers
 
